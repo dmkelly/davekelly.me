@@ -42,7 +42,7 @@ const ImageContainer = styled.div`
 const Bio = () => {
   const data = useStaticQuery(graphql`
     query BioQuery {
-      avatar: file(absolutePath: { regex: "/profile-pic.jpg/" }) {
+      avatar: file(absolutePath: { regex: "/dave-waterfront_square.jpg/" }) {
         childImageSharp {
           fixed(width: 200, height: 200) {
             ...GatsbyImageSharpFixed
@@ -107,11 +107,7 @@ const Bio = () => {
               Icon={FaLinkedin}
               title="LinkedIn"
             />
-            <SocialIcon
-              to="/kelly-resume.pdf"
-              Icon={FaFileAlt}
-              title="Resume"
-            />
+            <SocialIcon to="/resume" Icon={FaFileAlt} title="Resume" />
             <SocialIcon to="/rss.xml" Icon={FaRss} title="Feed" />
           </div>
         </div>
