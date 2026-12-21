@@ -3,9 +3,8 @@
  *
  * Run after `gatsby build`:  npm run build:pdf
  *
- * The site itself builds on Node 10, but Playwright needs a modern Node
- * (18+), so this step is kept separate from `gatsby build`. Browsers are
- * installed with:  npx playwright install chromium
+ * Needs Node 18+ (see .nvmrc). Browsers are installed with:
+ *   npx playwright install chromium
  */
 
 // Keep this file's syntax Node 10 compatible so the guard below can print.
@@ -13,8 +12,7 @@ const major = parseInt(process.versions.node.split(".")[0], 10)
 if (major < 18) {
   console.error(
     `generate-resume-pdf requires Node 18 or newer (running ${process.version}).\n` +
-      `The Gatsby build uses Node 10, so switch versions for this step, e.g.\n` +
-      `  nvm use 20 && npm run build:pdf`
+      `Run \`nvm use\` first (see .nvmrc).`
   )
   process.exit(1)
 }

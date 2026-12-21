@@ -7,23 +7,17 @@ jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
     env:
-      GOOGLE_ANALYTICS_ID: ${{ secrets.GOOGLE_ANALYTICS_ID }}
       DAVE_TEST: dave-test
     steps:
     - name: Checkout
-      uses: actions/checkout@v1
-    - name: Build
-      uses: actions/setup-node@v1
+      uses: actions/checkout@v4
+    - name: Setup Node
+      uses: actions/setup-node@v4
       with:
-        node-version: '10.x'
-    - run: npm install
+        node-version-file: '.nvmrc'
+        cache: npm
+    - run: npm ci
     - run: npm run build
-    # Playwright needs a newer Node than the Gatsby build, so the PDF
-    # is generated in its own step after the site is built.
-    - name: Use Node for PDF generation
-      uses: actions/setup-node@v1
-      with:
-        node-version: '20.x'
     - run: npx playwright install --with-deps chromium
     - run: npm run build:pdf
     - name: Deploy
