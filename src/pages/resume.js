@@ -202,8 +202,8 @@ const jobs = [
     summary:
       "Agency that builds the first GA version of new products. Worked concurrently with AppliedQ",
     bullets: [
-      "Full-stack engineer on a two-person team that built v1 of Brightcove Gallery over 9 months. Helped define parts of the architecture and built the entire WYSIWYG authoring environment that lets customers create hosted video portal sites without technical skills. (AWS, Node.JS, MongoDB, Backbone)",
-      "Gallery became Brightcove’s flagship product for its digital marketing business unit. Its success contributed to the decision to build In-Page Experiences, which I was later selected to lead",
+      "Full-stack engineer on a two-person team that built the first version of Brightcove Gallery over nine months. Helped define the application architecture and independently built the WYSIWYG authoring environment, enabling customers to create and manage hosted video portals without technical expertise.",
+      "Gallery became the flagship product of Brightcove’s digital marketing business unit. Its success helped drive the decision to develop In-Page Experiences, which I was later selected to lead.",
     ],
   },
 ]
