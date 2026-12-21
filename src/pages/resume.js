@@ -81,6 +81,13 @@ const PrintStyles = createGlobalStyle`
       color: inherit;
       box-shadow: none;
       text-decoration: none;
+      font-weight: normal;
+    }
+
+    /* Tighten the space between the name and the contact line */
+    h1 {
+      margin-top: 0;
+      margin-bottom: 0.25rem;
     }
 
     h1,
@@ -101,7 +108,7 @@ const PrintStyles = createGlobalStyle`
 const jobs = [
   {
     company: "Agenda Hero, Inc.",
-    location: "Boston, MA",
+    location: "Remote",
     role: "Founding Engineer",
     dates: "2023 – 2026",
     summary:
@@ -115,7 +122,7 @@ const jobs = [
   },
   {
     company: "Kelly Labs LLC",
-    location: "Boston, MA",
+    location: "Remote",
     role: "Fractional Engineer",
     dates: "2020 – 2023",
     summary:
@@ -135,7 +142,7 @@ const jobs = [
   },
   {
     company: "Blogist LLC",
-    location: "Boston, MA",
+    location: "Remote",
     role: "Cofounder, President of Operations",
     dates: "2019 – 2022",
     summary:
