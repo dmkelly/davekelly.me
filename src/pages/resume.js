@@ -138,12 +138,12 @@ const jobs = [
     role: "Cofounder, President of Operations",
     dates: "2019 – 2022",
     summary:
-      "Bootstrapped talent management company, with an in-house platform used by its talent managers and its roster of social media influencers",
+      "Bootstrapped influencer management company with an internally developed platform supporting talent managers and their roster of creators.",
     bullets: [
-      "Pivoted from a brand-facing product to an influencer-facing one after finding less friction in adoption and stronger founder-market fit. Repurposed the platform in a few weeks and found traction",
-      "Grew to $3M in gross billings in the final year without outside funding",
-      "Solo engineer responsible for the product roadmap and platform development",
-      "Responsible for platform, finance, legal, and admin functions, including a finance team of in-house and external contributors who reported to me",
+      "Pivoted the business from a brand-facing product to an influencer management company, repurposing the existing platform in a matter of weeks to become the internal operating system for the business. The new model demonstrated stronger adoption potential and founder-market fit.",
+      "Grew the business to $3M in annual gross billings in its final year, without outside funding.",
+      "Sole engineer, independently building and maintaining the platform while owning its product roadmap and technical direction.",
+      "Led business operations across finance, legal, administration, and technology, including management of an internal and external finance team.",
     ],
   },
   {
