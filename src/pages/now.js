@@ -1,7 +1,7 @@
 import React from "react"
 import { graphql, Link } from "gatsby"
 import Layout from "../components/layouts/center"
-import SEO from "../components/seo"
+import Seo from "../components/seo"
 
 class Now extends React.Component {
   render() {
@@ -11,7 +11,7 @@ class Now extends React.Component {
 
     return (
       <Layout location={location} title={siteTitle}>
-        <SEO title="Now" />
+        <Seo title="Now" />
         <h1>Now</h1>
         <div dangerouslySetInnerHTML={{ __html: html }} />
         <p>

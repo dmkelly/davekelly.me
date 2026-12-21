@@ -2,7 +2,7 @@ import "../style.css"
 import React from "react"
 import { graphql } from "gatsby"
 import Layout from "../components/layouts/leftEdge"
-import SEO from "../components/seo"
+import Seo from "../components/seo"
 import Bio from "../components/bio"
 import PostsList from "../components/postsList"
 
@@ -14,7 +14,7 @@ class BlogIndex extends React.Component {
 
     return (
       <Layout location={location} title={siteTitle}>
-        <SEO title={siteTitle} />
+        <Seo title={siteTitle} />
         <Bio />
         <PostsList basePath={`/${blogPrefix}`} posts={posts} />
       </Layout>
@@ -34,7 +34,7 @@ export const pageQuery = graphql`
     }
     allMarkdownRemark(
       filter: { fileAbsolutePath: { regex: "/blog/" } }
-      sort: { fields: [frontmatter___date], order: DESC }
+      sort: { frontmatter: { date: DESC } }
     ) {
       edges {
         node {

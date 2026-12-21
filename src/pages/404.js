@@ -1,7 +1,7 @@
 import React from "react"
 import { graphql, Link } from "gatsby"
 import Layout from "../components/layouts/center"
-import SEO from "../components/seo"
+import Seo from "../components/seo"
 
 class NotFoundPage extends React.Component {
   render() {
@@ -10,7 +10,7 @@ class NotFoundPage extends React.Component {
 
     return (
       <Layout location={location} title={siteTitle}>
-        <SEO title="Page Not Found" />
+        <Seo title="Page Not Found" />
         <h1>Not Found</h1>
         <p>This page doesn&#39;t exist...</p>
         <p>

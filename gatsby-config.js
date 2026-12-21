@@ -48,16 +48,9 @@ module.exports = {
         ],
       },
     },
+    `gatsby-plugin-image`,
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,
-    {
-      resolve: `gatsby-plugin-google-analytics`,
-      options: {
-        trackingId: process.env.GOOGLE_ANALYTICS_ID,
-        anonymize: true,
-        respectDNT: true,
-      },
-    },
     {
       resolve: `gatsby-plugin-feed`,
       options: {
@@ -92,7 +85,7 @@ module.exports = {
             query: `
               {
                 allMarkdownRemark(
-                  sort: {order: DESC, fields: [frontmatter___date]},
+                  sort: {frontmatter: {date: DESC}},
                   filter: {fileAbsolutePath: {regex: "/blog/"}}
                 ) {
                   edges {
@@ -127,7 +120,7 @@ module.exports = {
         background_color: `#ffffff`,
         theme_color: `#663399`,
         display: `minimal-ui`,
-        icon: `content/assets/profile-pic.jpg`,
+        icon: `content/assets/dave-waterfront_square.jpg`,
       },
     },
     `gatsby-plugin-offline`,
