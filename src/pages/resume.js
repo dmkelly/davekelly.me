@@ -189,10 +189,9 @@ const jobs = [
     summary:
       "Startup converging broadcast TV and IP networks to deliver and synchronize content and advertising across both",
     bullets: [
-      "Built a platform that accepted playback beacons from OTT video ads, mapped the associated IP address to an advertising pixel, and retargeted that household-level profile with the same campaign across the web. Partnered with DataXu for the pixel mapping",
-      "Secured an exclusive two-way partnership with Arris, a broadcast hardware and infrastructure provider that was upgrading to IP-based delivery of broadcast media",
-      "Ran a six-figure pilot with Sapient for a single brand’s campaign, which outperformed the agency’s control campaigns for the same brand on other networks",
-      "Wound down in 2015 after an unsuccessful seed raise",
+      "Designed and built a platform that connected OTT ad-viewing events to household-level advertising profiles, enabling campaigns to retarget viewers across the web. Integrated with a data management platform (DMP) for IP-to-household matching.",
+      "Secured an exclusive technology integration partnership with a broadcast infrastructure provider, extending the platform’s capabilities into existing broadcast delivery systems.",
+      "Played a key role in delivering a six-figure pilot with an ad agency for a major brand. The campaign outperformed the brand’s control campaigns on other networks.",
     ],
   },
   {
