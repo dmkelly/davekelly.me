@@ -151,12 +151,34 @@ const jobs = [
     location: "Boston, MA",
     role: "Senior → Staff Software Engineer",
     dates: "2015 – 2019",
+    summary:
+      "Enterprise video platform for publishing, managing, and monetizing video content across digital channels.",
     bullets: [
-      "Audience: one of two engineers who built the Audience module from scratch, going from small experiments to general availability in about 3 months for its debut at Brightcove’s Play conference. Audience ties video viewing data to contacts in customers’ marketing automation platforms, enabling more holistic engagement strategies. Joined sales and marketing at Oracle’s Modern Marketing Experience to show customers and prospects how it fit their use cases and integrated with their systems. (AWS, Node.JS, MongoDB, Postgres, Redis, Angular)",
-      "In-Page Experiences: Product Owner. Defined the architecture and worked closely with design and product management to deliver an exceptional user experience. Led a small team (a junior engineer and fractional QA) that shipped on time over a few quarters despite an aggressive scope. Promoted from Senior to Staff Engineer after launch. (AWS, Node.JS, MongoDB, React, Redux)",
-      "Live: joined the Live UI team to help it reach general availability on a full rebuild of the product, with new architecture and new capabilities. Coordinated across backend, product management, and design, and became Product Owner when the previous one left the company. (React, Redux, TypeScript)",
-      "Ooyala acquisition: tapped by management to join the acquisition committee, responsible for defining the plan to consolidate Ooyala’s content management platform into Brightcove’s, to be executed as soon as the acquisition closed. The plan covered placing Ooyala engineers into Brightcove teams and consolidating features",
-      "Frontend guild: founding member of a roughly 30-person guild of frontend engineers, designers, and product managers that defined shared best practices, tools, and libraries, speeding up feature development and making it easier to move engineers between teams. Owned “studio components”, the guild’s flagship React component library that let teams rapidly build UIs consistent with Brightcove’s product design. Mentored junior engineers and was the go-to engineer for thinking through implementations",
+      {
+        label: "Audience:",
+        text:
+          "One of two engineers who built the Audience module from initial experiments to general availability in approximately three months, in time for its debut at Brightcove’s Play conference. Connected video viewing data with contacts in customers’ marketing automation platforms, enabling more holistic audience engagement. Represented the product alongside sales and marketing at Oracle’s Modern Marketing Experience, demonstrating customer use cases and integrations.",
+      },
+      {
+        label: "In-Page Experiences:",
+        text:
+          "Product Owner responsible for architecture and delivery of a new product experience. Partnered with design and product management to define the user experience and led a small team of a junior engineer and fractional QA to deliver an ambitious scope on schedule over several quarters. Promoted from Senior to Staff Software Engineer following launch.",
+      },
+      {
+        label: "Live:",
+        text:
+          "Joined the Live UI team during a full product rebuild, helping bring the redesigned platform and its new capabilities to general availability. Coordinated across engineering, product management, and design, and assumed Product Owner responsibilities when the previous owner left.",
+      },
+      {
+        label: "Ooyala acquisition:",
+        text:
+          "Selected by management to join the acquisition planning committee, defining the strategy for consolidating Ooyala’s content management platform into Brightcove’s following the acquisition. Developed plans for engineering team integration and feature consolidation.",
+      },
+      {
+        label: "Frontend guild:",
+        text:
+          "Founding member of a 30-person cross-functional guild that established shared frontend practices, tools, and libraries to accelerate development and facilitate movement between teams. Owned Studio Components, the guild’s flagship React component library, enabling rapid development of UIs consistent with Brightcove’s product design. Mentored junior engineers and advised teams on implementation approaches.",
+      },
     ],
   },
   {
@@ -282,10 +304,10 @@ class Resume extends React.Component {
             from idea to product-market fit.
           </strong>{" "}
           I work across product strategy, technical architecture, and hands-on
-          engineering to validate opportunities, define roadmaps, and build and
-          launch v1 products. Most recently, I was Agenda Hero’s founding
-          engineer (200+ paying customers, 40,000+ users). Before that, I
-          cofounded a bootstrapped company that reached $3M in gross billings.
+          engineering to validate opportunities, define roadmaps, and
+          build/launch v1 products. I was the founding engineer at Agenda Hero
+          (200+ paying customers, 40,000+ users). Previously, I cofounded a
+          bootstrapped company that reached $3M in gross billings.
         </p>
 
         <h2>Experience</h2>
