@@ -3,23 +3,12 @@
  *
  * Run after `gatsby build`:  npm run build:pdf
  *
- * Needs Node 18+ (see .nvmrc). Browsers are installed with:
- *   npx playwright install chromium
+ * Browsers are installed with:  npx playwright install chromium
  */
 
-// Keep this file's syntax Node 10 compatible so the guard below can print.
-const major = parseInt(process.versions.node.split(".")[0], 10)
-if (major < 18) {
-  console.error(
-    `generate-resume-pdf requires Node 18 or newer (running ${process.version}).\n` +
-      `Run \`nvm use\` first (see .nvmrc).`
-  )
-  process.exit(1)
-}
-
-const fs = require("fs")
-const http = require("http")
-const path = require("path")
+const fs = require("node:fs")
+const http = require("node:http")
+const path = require("node:path")
 
 const PUBLIC_DIR = path.resolve(__dirname, "..", "public")
 const OUTPUT = path.join(PUBLIC_DIR, "kelly-resume.pdf")
@@ -77,9 +66,10 @@ async function main() {
   const { chromium } = require("playwright")
   const server = await startServer()
   const { port } = server.address()
-  const browser = await chromium.launch()
+  let browser
 
   try {
+    browser = await chromium.launch()
     const page = await browser.newPage()
     await page.goto(`http://127.0.0.1:${port}/resume/`, {
       waitUntil: "networkidle",
@@ -97,7 +87,7 @@ async function main() {
     })
     console.log(`Wrote ${path.relative(process.cwd(), OUTPUT)}`)
   } finally {
-    await browser.close()
+    await browser?.close()
     server.close()
   }
 }
