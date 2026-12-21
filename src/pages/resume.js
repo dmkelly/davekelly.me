@@ -104,13 +104,12 @@ const jobs = [
     role: "Founding Engineer",
     dates: "2023 – 2026",
     summary:
-      "Seed-stage ($5.6M) AI-powered platform that reduces the cognitive load of managing busy schedules, used by 40,000+ people across families, schools, teams, clubs, and other organizations",
+      "Seed-stage ($5.6M) AI-powered platform that reduces the cognitive load of managing busy schedules, serving 40,000+ people across families, schools, teams, clubs, and other organizations.",
     bullets: [
-      "One of three engineers, reporting directly to the CEO. Defined the full-stack architecture behind the platform’s customizable planner design and interactivity features: a composable system of UI building blocks that can be assembled into beautiful, interactive planners",
-      "Built an AI feature that lets an LLM generate bespoke planner designs compatible with the planner architecture and UI framework, which authors can then customize by hand or refine with follow-up chat messages",
-      "Owned product roadmap, engineering, and alignment with the go-to-market team while the CEO focused on fundraising. Advised CEO on strategy and product direction",
-      "Reported product metrics to the CEO, explaining why they changed since the previous report and how they compared to expectations, so the company could gauge its progress and growth",
-      "Found product-market fit by interviewing users and prospects, incorporating their feedback into the roadmap, and rapidly iterating on experimental features. Reached 200+ paying customers without a focus on monetization",
+      "One of three engineers, reporting directly to the CEO. Defined the platform’s full-stack architecture, including a composable system of UI building blocks powering customizable, interactive planner experiences.",
+      "Built an AI-powered design feature that uses LLMs to generate bespoke planner experiences within the platform’s existing architecture, allowing authors to customize designs manually or refine them through follow-up conversations.",
+      "Collaborated with the CEO on product strategy, translating customer feedback and business priorities into the product roadmap. Worked closely with the go-to-market team to align product development with messaging.",
+      "Stepped into broader product and engineering leadership responsibilities during the CEO’s focus on fundraising, temporarily owning product strategy, roadmap, and engineering execution.",
     ],
   },
   {
