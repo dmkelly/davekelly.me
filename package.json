@@ -48,6 +48,7 @@
   "devDependencies": {
     "husky": "3.0.5",
     "lint-staged": "9.4.0",
+    "playwright": "1.66.1",
     "prettier": "1.19.1"
   },
   "homepage": "https://github.com/gatsbyjs/gatsby-starter-blog#readme",
@@ -62,6 +63,7 @@
   },
   "scripts": {
     "build": "gatsby build",
+    "build:pdf": "node scripts/generate-resume-pdf.js",
     "develop": "gatsby develop",
     "format": "prettier --write \"**/*.{js,js,json,md}\"",
     "start": "npm run develop",

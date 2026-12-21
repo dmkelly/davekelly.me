@@ -18,6 +18,14 @@ jobs:
         node-version: '10.x'
     - run: npm install
     - run: npm run build
+    # Playwright needs a newer Node than the Gatsby build, so the PDF
+    # is generated in its own step after the site is built.
+    - name: Use Node for PDF generation
+      uses: actions/setup-node@v1
+      with:
+        node-version: '20.x'
+    - run: npx playwright install --with-deps chromium
+    - run: npm run build:pdf
     - name: Deploy
       uses: JamesIves/github-pages-deploy-action@releases/v3
       with:
