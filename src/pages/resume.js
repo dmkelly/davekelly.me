@@ -117,10 +117,19 @@ const jobs = [
     location: "Boston, MA",
     role: "Fractional Engineer",
     dates: "2020 – 2023",
-    summary: "Fractional engineering to help clients build v1 of new products",
+    summary:
+      "Fractional product engineering for companies building and launching new products.",
     bullets: [
-      "Brightcove Beacon: sole frontend engineer (React, JavaScript) for the Pages Module of a new platform that lets Brightcove’s media customers manage TV app experiences for their audiences. Took it from design to general availability in about 9 months, on schedule and using about 60% of the budget Brightcove’s finance department allocated. Launched with paying customers, and continued building features after launch",
-      "Agenda Hero: fractional full-stack engineer building features to help find product-market fit, then joined the team full time",
+      {
+        label: "Brightcove Beacon:",
+        text:
+          "Sole frontend engineer for the Pages Module of a new platform enabling media companies to manage TV app experiences. Owned frontend architecture and technical decisions, collaborating directly with product and design to translate concepts into implementation and coordinating with backend engineers. Took the module from design through general availability in approximately nine months, delivering on schedule within approximately 60% of the allocated budget. Launched with paying customers and continued developing features post-launch.",
+      },
+      {
+        label: "Agenda Hero:",
+        text:
+          "Joined as a fractional full-stack engineer, working directly with the CEO to build and iterate on product features. Provided feedback on business and product direction before joining the company full time as founding engineer.",
+      },
     ],
   },
   {
@@ -297,9 +306,15 @@ class Resume extends React.Component {
               </p>
             )}
             <ul>
-              {job.bullets.map(b => (
-                <li key={b}>{b}</li>
-              ))}
+              {job.bullets.map(b =>
+                typeof b === "string" ? (
+                  <li key={b}>{b}</li>
+                ) : (
+                  <li key={b.label}>
+                    <strong>{b.label}</strong> {b.text}
+                  </li>
+                )
+              )}
             </ul>
             {job.note && (
               <p>
