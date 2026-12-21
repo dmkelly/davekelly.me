@@ -2,7 +2,7 @@ import React from "react"
 import { graphql, Link } from "gatsby"
 import styled from "styled-components"
 import Layout from "../components/layouts/center"
-import SEO from "../components/seo"
+import Seo from "../components/seo"
 import PostNav from "../components/postNav"
 import { rhythm, scale } from "../utils/typography"
 
@@ -19,7 +19,7 @@ class BlogPostTemplate extends React.Component {
 
     return (
       <Layout location={this.props.location} title={siteTitle}>
-        <SEO
+        <Seo
           title={post.frontmatter.title}
           description={post.frontmatter.description || post.excerpt}
         />

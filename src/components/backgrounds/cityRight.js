@@ -1,45 +1,45 @@
 import React from "react"
-import { graphql, StaticQuery } from "gatsby"
 import styled from "styled-components"
-import BackgroundImage from "gatsby-background-image"
+import { StaticImage } from "gatsby-plugin-image"
 
-const BackgroundSection = ({ className, children, fileName }) => (
-  <StaticQuery
-    query={graphql`
-      query {
-        background: file(absolutePath: { regex: "/background.jpg/" }) {
-          childImageSharp {
-            fluid(quality: 90, maxWidth: 1920) {
-              ...GatsbyImageSharpFluid_withWebp
-            }
-          }
-        }
-      }
-    `}
-    render={data => {
-      const imageData = data.background.childImageSharp.fluid
-
-      return (
-        <BackgroundImage
-          Tag="div"
-          className={className}
-          fluid={imageData}
-          backgroundColor={`#040e18`}
-        >
-          {children}
-        </BackgroundImage>
-      )
-    }}
-  />
-)
-
-const StyledBackgroundSection = styled(BackgroundSection)`
+const Container = styled.div`
+  position: relative;
   height: 100%;
   width: 100%;
-  background-attachment: fixed;
-  background-position: center center;
-  background-repeat: no-repeat;
-  background-size: cover;
+  background-color: #040e18;
 `
 
-export default StyledBackgroundSection
+// Fixed full-viewport image behind the page content
+const imageStyle = {
+  position: `fixed`,
+  top: 0,
+  left: 0,
+  width: `100%`,
+  height: `100%`,
+  zIndex: 0,
+}
+
+const Content = styled.div`
+  position: relative;
+  z-index: 1;
+  height: 100%;
+`
+
+const BackgroundSection = ({ className, children }) => (
+  <Container className={className}>
+    <StaticImage
+      className="site-background"
+      src="../../../content/assets/background.jpg"
+      alt=""
+      aria-hidden="true"
+      layout="fullWidth"
+      quality={90}
+      placeholder="blurred"
+      style={imageStyle}
+      imgStyle={{ objectFit: `cover`, objectPosition: `center center` }}
+    />
+    <Content>{children}</Content>
+  </Container>
+)
+
+export default BackgroundSection

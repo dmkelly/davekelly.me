@@ -1,7 +1,7 @@
 import React from "react"
 import { graphql, Link } from "gatsby"
 import Layout from "../components/layouts/center"
-import SEO from "../components/seo"
+import Seo from "../components/seo"
 import ExternalLink from "../components/externalLink"
 import ObfuscatedEmail from "../components/obfuscatedEmail"
 import { createGlobalStyle } from "styled-components"
@@ -45,6 +45,7 @@ const PrintStyles = createGlobalStyle`
 
     header,
     footer,
+    .site-background,
     .no-print,
     .screen-only {
       display: none !important;
@@ -263,7 +264,7 @@ class Resume extends React.Component {
     return (
       <Layout location={location} title="Back to Home">
         <PrintStyles />
-        <SEO title="Resume" />
+        <Seo title="Resume" />
         <h1>David Kelly</h1>
         <div style={{ marginBottom: rhythm(1) }}>
           <span>Boston, MA</span>

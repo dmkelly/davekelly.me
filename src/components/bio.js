@@ -1,7 +1,7 @@
 import React from "react"
 import styled from "styled-components"
 import { useStaticQuery, graphql } from "gatsby"
-import Image from "gatsby-image"
+import { StaticImage } from "gatsby-plugin-image"
 import {
   FaGithub,
   FaLinkedin,
@@ -42,13 +42,6 @@ const ImageContainer = styled.div`
 const Bio = () => {
   const data = useStaticQuery(graphql`
     query BioQuery {
-      avatar: file(absolutePath: { regex: "/dave-waterfront_square.jpg/" }) {
-        childImageSharp {
-          fixed(width: 200, height: 200) {
-            ...GatsbyImageSharpFixed
-          }
-        }
-      }
       bio: file(absolutePath: { regex: "/bio.md/" }) {
         childMarkdownRemark {
           html
@@ -75,9 +68,12 @@ const Bio = () => {
     <Container>
       <Split>
         <ImageContainer>
-          <Image
-            fixed={data.avatar.childImageSharp.fixed}
-            alt={author}
+          <StaticImage
+            src="../../content/assets/dave-waterfront_square.jpg"
+            alt="Dave Kelly"
+            layout="fixed"
+            width={200}
+            height={200}
             style={{
               marginBottom: rhythm(1 / 2),
               minWidth: 200,

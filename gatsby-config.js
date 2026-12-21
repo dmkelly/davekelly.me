@@ -48,16 +48,9 @@ module.exports = {
         ],
       },
     },
+    `gatsby-plugin-image`,
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,
-    {
-      resolve: `gatsby-plugin-google-analytics`,
-      options: {
-        trackingId: process.env.GOOGLE_ANALYTICS_ID,
-        anonymize: true,
-        respectDNT: true,
-      },
-    },
     {
       resolve: `gatsby-plugin-feed`,
       options: {
@@ -92,7 +85,7 @@ module.exports = {
             query: `
               {
                 allMarkdownRemark(
-                  sort: {order: DESC, fields: [frontmatter___date]},
+                  sort: {frontmatter: {date: DESC}},
                   filter: {fileAbsolutePath: {regex: "/blog/"}}
                 ) {
                   edges {
