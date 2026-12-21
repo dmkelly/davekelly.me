@@ -214,8 +214,21 @@ const degrees = [
     year: "2013",
     degree: "Master of Science: Information Technology",
     details: [
-      "Focus on web and database technologies, including database performance and tuning. Project: web-based knowledge discovery tool to explore academic performance datasets",
-      "Graduate assistant for three graduate-level courses: database performance and tuning, database administration, and cyber security. Wrote course material, built the machine images the courses ran on in classroom labs, and graded assignments and tests",
+      {
+        label: "Focus:",
+        text:
+          "Web and database technologies, with an emphasis on database performance and tuning.",
+      },
+      {
+        label: "Project:",
+        text:
+          "Web-based knowledge discovery tool for exploring academic performance datasets.",
+      },
+      {
+        label: "Graduate Assistant:",
+        text:
+          "Supported three graduate-level courses: Database Performance and Tuning, Database Administration, and Cyber Security. Developed course materials and classroom lab environments, and graded assignments and exams.",
+      },
     ],
   },
   {
@@ -223,7 +236,8 @@ const degrees = [
     year: "2010",
     degree: "Bachelor of Science: Information Technology",
     details: [
-      "Concentration in web and database technologies. Minor in Business",
+      { label: "Minor:", text: "Business" },
+      { label: "Concentration:", text: "Web and database technologies" },
     ],
   },
 ]
@@ -353,11 +367,17 @@ class Resume extends React.Component {
               <em>{d.year}</em>
             </div>
             <em>{d.degree}</em>
-            {d.details.map(line => (
-              <p key={line} style={{ marginBottom: 0 }}>
-                {line}
-              </p>
-            ))}
+            {d.details.map(line =>
+              typeof line === "string" ? (
+                <p key={line} style={{ marginBottom: 0 }}>
+                  {line}
+                </p>
+              ) : (
+                <p key={line.label} style={{ marginBottom: 0 }}>
+                  <strong>{line.label}</strong> {line.text}
+                </p>
+              )
+            )}
           </section>
         ))}
 
